@@ -294,56 +294,56 @@ FORMAT(Spent, "#,##0,,.0#M") & " (" & FORMAT(Pct, "0.1%") & ")"
 This page summarizes order and revenue performance with key cards for **Total Orders**, **Total Revenue**, **Total Spend**, **Total Profit**, and **ROAS**. It also breaks down revenue by **Ads Sales vs Direct Sales**, city contribution, category mix, and daily revenue/profit trend.
 
 <p align="center">
-  <img src="image (4).png" alt="Sales Overview Dashboard" width="92%">
+  <img src="Sales Overview Dashboard.png" alt="Sales Overview Dashboard" width="92%">
 </p>
 
 ### 2️⃣ Marketing Overview Dashboard
 This page focuses on campaign efficiency, combining **budget**, **clicks**, **impressions**, **CTR**, **CPM**, and **ROAS** into one view. It supports campaign comparison and budget monitoring.
 
 <p align="center">
-  <img src="image (5).png" alt="Marketing Overview Dashboard" width="92%">
+  <img src="Marketing Overview Dashboard.png" alt="Marketing Overview Dashboard" width="92%">
 </p>
 
 ### 3️⃣ Trend Dashboard
 This page explores trend relationships between marketing and client behavior, such as spend vs budget, clicks vs CTR, impressions vs CPM, and ROAS over time.
 
 <p align="center">
-  <img src="image (8).png" alt="Trend Dashboard" width="92%">
+  <img src="Trend Dashboard.png" alt="Trend Dashboard" width="92%">
 </p>
 
 ### 4️⃣ Customer Insight Dashboard
 This page highlights client acquisition patterns, category-level customer mix, CAC, new/repeat client distribution, and campaign-level conversion behavior.
 
 <p align="center">
-  <img src="image (9).png" alt="Customer Insight Dashboard" width="92%">
+  <img src="Customer Insight Dashboard.png" alt="Customer Insight Dashboard" width="92%">
 </p>
 
 ### 5️⃣ Marketing Detail View – Budget & KPI Selector
 This detailed page demonstrates parameter-driven KPI switching, campaign table exploration, ad spend versus total budget, and weekly budget versus actual spend.
 
 <p align="center">
-  <img src="image (7).png" alt="Marketing Detail View" width="92%">
+  <img src="Marketing Detail View.png" alt="Marketing Detail View" width="92%">
 </p>
 
 ### 6️⃣ Sales Detail View – Profitability Tooltip Interaction
 This detailed view shows how the report supports hover tooltip analysis by displaying **COGS**, **Tooltip Marketing Spend**, and **_Total Profit** alongside Revenue.
 
 <p align="center">
-  <img src="image (6).png" alt="Sales Detail Tooltip View" width="92%">
+  <img src="Sales Detail Tooltip View.png" alt="Sales Detail Tooltip View" width="92%">
 </p>
 
 ### 7️⃣ Marketing Tooltip / Dynamic KPI Example
 This screenshot illustrates a focused trend visual for **Total Impressions**, **Total Budget**, **Total Clicks**, **ROAS**, **Cost per Cmt+Ib**, **Conversion**, and **ROI** by day.
 
 <p align="center">
-  <img src="image (11).png" alt="Marketing Trend Tooltip Example" width="92%">
+  <img src="Marketing Trend Tooltip Example.png" alt="Marketing Trend Tooltip Example" width="92%">
 </p>
 
 ### 8️⃣ Profitability Tooltip Example
 This screenshot highlights the relationship between **COGS**, **Tooltip Marketing Spend**, and **_Total Profit**, with a Revenue KPI card shown alongside.
 
 <p align="center">
-  <img src="image (10).png" alt="Profitability Tooltip Example" width="92%">
+  <img src="Profitability Tooltip Example.png" alt="Profitability Tooltip Example" width="92%">
 </p>
 
 ---
