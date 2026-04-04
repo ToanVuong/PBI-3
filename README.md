@@ -411,7 +411,7 @@ Based on the screenshots and measures provided, the dashboard reveals several hi
 ---
 
 ## 🚀 How to Use
-1. Open the `.pbix` file in **Power BI Desktop**
+1. Open the `Fashion Marketing & Sales Analysis Dashboard.pbix` file in **Power BI Desktop**
 2. Refresh the dataset if needed
 3. Navigate through the main report pages:
    - Sales Overview
